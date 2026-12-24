@@ -22,6 +22,7 @@
 因此诸如 OpenWRT、Debian 之类的 linux 发行版应使用无后缀版本（开启 auto_redirect，作为主路由或旁路网关实现透明代理）
 
 其他如 Windows、安卓、iOS 均应使用有后缀的版本（不使用 auto_redirect）
+注：`sing-box_v1.15` 中 `singbox_win.json` 同样适用于 Windows/Android/iOS 客户端。 安全提示：如需在局域网访问 `clash_api`，请将监听地址改回 `0.0.0.0:9090` 并务必设置 `secret`。
 
 p.s. 使用openwrt配套脚本需要满足：确保使用官方 ipk 方式安装（需要支持/etc/init.d/sing-box 指令）
 openwrt端的**mac地址过滤、仅常用端口代理**脚本在1.14中已不再需要（config中的bypass、exclude字段可实现等同效果）
@@ -33,8 +34,9 @@ openwrt端的**mac地址过滤、仅常用端口代理**脚本在1.14中已不�
 3. 在 sub-store 的文件管理功能中编辑 singbox_template.json 添加一个脚本操作，并且选择链接：
 
 ```
-https://ghfast.top/raw.githubusercontent.com/LongLights/sing-box_template_merge_sub-store/main/merge.js#name=<你在sub-store中的订阅名称>&type=<在sub-store中的订阅类型>
+https://ghfast.top/raw.githubusercontent.com/Mk8gg/sing-box_template_merge_sub-store/main/merge.js#name=<你在sub-store中的订阅名称>&type=<在sub-store中的订阅类型>
 ```
+如需引入自定义规则文件，可在链接末尾追加 `&rules=<规则文件名>`。
 
 type 可以赋值 0 或 1,0 表示单条订阅，1 表示组合订阅
 
