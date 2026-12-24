@@ -34,13 +34,17 @@ openwrt端的**mac地址过滤、仅常用端口代理**脚本在1.14中已不�
 3. 在 sub-store 的文件管理功能中编辑 singbox_template.json 添加一个脚本操作，并且选择链接：
 
 ```
-https://ghfast.top/raw.githubusercontent.com/Mk8gg/sing-box_template_merge_sub-store/main/merge.js#name=<你在sub-store中的订阅名称>&type=<在sub-store中的订阅类型>
+https://cdn.jsdelivr.net/gh/Mk8gg/sing-box_template_merge_sub-store@main/merge.js#name=<你在sub-store中的订阅名称>&type=<在sub-store中的订阅类型>&noCache
 ```
 如需引入自定义规则文件，可在链接末尾追加 `&rules=<规则文件名>`。
 
 type 可以赋值 0 或 1,0 表示单条订阅，1 表示组合订阅
 
 4. 添加脚本操作后再次访问 sub-store 中的 singbox_template.json，就已经是把节点信息正确插入的完整可用配置了
+
+`sing-box_v1.14` 模板 jsDelivr 引用地址：
+- Linux/OpenWRT：`cdn.jsdelivr.net/gh/Mk8gg/sing-box_template_merge_sub-store@main/sing-box_v1.14/singbox.json`
+- Windows/Android/iOS：`cdn.jsdelivr.net/gh/Mk8gg/sing-box_template_merge_sub-store@main/sing-box_v1.14/singbox_win.json`
 
 ## 关于链式代理及中继节点分组
 
