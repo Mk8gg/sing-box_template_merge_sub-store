@@ -2,7 +2,7 @@
     "http_clients": [
         {
             "tag": "proxy-client",
-            "detour": "Default"
+            "detour": "🚀 Default"
         }
     ],
     "experimental": {
@@ -11,7 +11,7 @@
             "external_ui": "ui",
             "secret": "",
             "external_ui_download_url": "https://github.com/MetaCubeX/Yacd-meta/archive/gh-pages.zip",
-            "external_ui_download_detour": "Default",
+            "external_ui_download_detour": "🚀 Default",
             "default_mode": "rule"
         },
         "cache_file": {
@@ -29,7 +29,7 @@
                 "tag": "proxy_dns",
                 "type": "https",
                 "server": "8.8.8.8",
-                "detour": "Default"
+                "detour": "🚀 Default"
             },
             {
                 "tag": "cn_dns",
@@ -103,63 +103,63 @@
     "outbounds": [
         {
             "type": "selector",
-            "tag": "Default",
-            "outbounds": [ "Auto", "Direct-Out" ]
+            "tag": "🚀 Default",
+            "outbounds": [ "⚡ Auto", "🎯 Direct-Out" ]
         },
         {
             "type": "urltest",
-            "tag": "Auto",
+            "tag": "⚡ Auto",
             "outbounds": [ ],
             "interval": "3m",
             "tolerance": 30
         },
         {
             "type": "selector",
-            "tag": "Relay",
-            "outbounds": [ "Direct-Out" ]
+            "tag": "🔗 Relay",
+            "outbounds": [ "🎯 Direct-Out" ]
         },
         {
             "type": "selector",
-            "tag": "PayPal",
-            "outbounds": [ "Default", "Auto" ]
+            "tag": "💳 PayPal",
+            "outbounds": [ "🚀 Default", "⚡ Auto" ]
         },
         {
             "type": "selector",
-            "tag": "AI-Service",
-            "outbounds": [ "Default", "Auto" ]
+            "tag": "🤖 AI-Service",
+            "outbounds": [ "🚀 Default", "⚡ Auto" ]
         },
         {
             "type": "selector",
-            "tag": "TikTok",
-            "outbounds": [ "Default", "Auto" ]
+            "tag": "🎵 TikTok",
+            "outbounds": [ "🚀 Default", "⚡ Auto" ]
         },
         {
             "type": "selector",
-            "tag": "Streaming-Media",
-            "outbounds": [ "Default", "Auto" ]
+            "tag": "🎬 Streaming-Media",
+            "outbounds": [ "🚀 Default", "⚡ Auto" ]
         },
         {
             "type": "selector",
-            "tag": "Telegram",
-            "outbounds": [ "Default", "Auto" ]
+            "tag": "💬 Telegram",
+            "outbounds": [ "🚀 Default", "⚡ Auto" ]
         },
         {
             "type": "selector",
-            "tag": "Instagram",
-            "outbounds": [ "Default", "Auto" ]
+            "tag": "📸 Instagram",
+            "outbounds": [ "🚀 Default", "⚡ Auto" ]
         },
         {
             "type": "selector",
-            "tag": "Emby",
-            "outbounds": [ "Default", "Auto", "Direct-Out" ]
+            "tag": "🍿 Emby",
+            "outbounds": [ "🚀 Default", "⚡ Auto", "🎯 Direct-Out" ]
         },
         {
             "type": "direct",
-            "tag": "Direct-Out"
+            "tag": "🎯 Direct-Out"
         }
     ],
     "route": {
-        "final": "Default",
+        "final": "🚀 Default",
         "auto_detect_interface": true,
         "default_http_client": "proxy-client",
         "default_domain_resolver": { "server": "cn_dns" },
@@ -281,7 +281,7 @@
             {
                 "network": "icmp",
                 "action": "route",
-                "outbound": "Direct-Out"
+                "outbound": "🎯 Direct-Out"
             },
             {
                 "port": [ 20, 21, 22, 23, 53, 80, 123, 143, 194, 443, 465, 587, 853, 993, 995, 998, 2052, 2053, 2082, 2083, 2086, 2095, 2096, 5222, 5228, 5229, 5230, 8080, 8443, 8880, 8888, 8889 ],
@@ -311,31 +311,31 @@
             },
             {
                 "clash_mode": "direct",
-                "outbound": "Direct-Out"
+                "outbound": "🎯 Direct-Out"
             },
             {
                 "clash_mode": "global",
-                "outbound": "Default"
+                "outbound": "🚀 Default"
             },
             {
                 "ip_is_private": true,
                 "action": "route",
-                "outbound": "Direct-Out"
+                "outbound": "🎯 Direct-Out"
             },
             {
                 "protocol": "bittorrent",
                 "action": "route",
-                "outbound": "Direct-Out"
+                "outbound": "🎯 Direct-Out"
             },
             {
                 "domain_suffix": [ "ghfast.top" ],
                 "action": "route",
-                "outbound": "Direct-Out"
+                "outbound": "🎯 Direct-Out"
             },
             {
                 "domain_suffix": [ "googleapis.cn", "push.apple.com" ],
                 "action": "route",
-                "outbound": "Default"
+                "outbound": "🚀 Default"
             },
             {
                 "type": "logical",
@@ -356,57 +356,57 @@
             {
                 "domain_suffix": [ "uhdnow.com", "023168.xyz" ],
                 "action": "route",
-                "outbound": "Emby"
+                "outbound": "🍿 Emby"
             },
             {
                 "rule_set": "emby",
                 "action": "route",
-                "outbound": "Emby"
+                "outbound": "🍿 Emby"
             },
             {
                 "rule_set": "paypal",
                 "action": "route",
-                "outbound": "PayPal"
+                "outbound": "💳 PayPal"
             },
             {
                 "rule_set": "telegramsite",
                 "action": "route",
-                "outbound": "Telegram"
+                "outbound": "💬 Telegram"
             },
             {
                 "rule_set": "tiktok",
                 "action": "route",
-                "outbound": "TikTok"
+                "outbound": "🎵 TikTok"
             },
             {
                 "rule_set": "instagram",
                 "action": "route",
-                "outbound": "Instagram"
+                "outbound": "📸 Instagram"
             },
             {
                 "rule_set": "aiservice",
                 "action": "route",
-                "outbound": "AI-Service"
+                "outbound": "🤖 AI-Service"
             },
             {
                 "domain_suffix": "sexlikereal.com",
                 "action": "route",
-                "outbound": "Streaming-Media"
+                "outbound": "🎬 Streaming-Media"
             },
             {
                 "rule_set": [ "netflixsite", "hbo", "disney", "hulu" ],
                 "action": "route",
-                "outbound": "Streaming-Media"
+                "outbound": "🎬 Streaming-Media"
             },
             {
                 "rule_set": "cngames",
                 "action": "route",
-                "outbound": "Direct-Out"
+                "outbound": "🎯 Direct-Out"
             },
             {
                 "rule_set": "gfw",
                 "action": "route",
-                "outbound": "Default"
+                "outbound": "🚀 Default"
             },
             {
                 "action": "resolve"
@@ -414,17 +414,17 @@
             {
                 "rule_set": "telegramip",
                 "action": "route",
-                "outbound": "Telegram"
+                "outbound": "💬 Telegram"
             },
             {
                 "rule_set": "netflixip",
                 "action": "route",
-                "outbound": "Streaming-Media"
+                "outbound": "🎬 Streaming-Media"
             },
             {
                 "rule_set": "cnip",
                 "action": "route",
-                "outbound": "Direct-Out"
+                "outbound": "🎯 Direct-Out"
             }
         ]
     }
