@@ -61,17 +61,8 @@
                 "server": "proxy_dns"
             },
             {
-                "type": "logical",
-                "mode": "or",
+                "rule_set": "cnsite",
                 "action": "route",
-                "rules": [
-                    {
-                        "domain_suffix": []
-                    },
-                    {
-                        "rule_set": "cnsite"
-                    }
-                ],
                 "server": "cn_dns"
             },
             {
