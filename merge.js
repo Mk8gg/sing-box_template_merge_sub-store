@@ -67,7 +67,7 @@ const terminalTags = proxies
   .map(p => p.tag);
 
 // 7. 遍历分组追加节点，跳过 Direct-Out、Block、Reject 等非代理选择组或包含 exclude_outbounds 的分组
-const EXCLUDED_GROUPS = new Set(["Direct-Out", "Block", "Reject"]);
+const EXCLUDED_GROUPS = new Set(["Direct-Out", "🎯 Direct-Out", "Block", "Reject"]);
 config.outbounds.forEach(group => {
   if (
     !Array.isArray(group.outbounds) ||
@@ -77,7 +77,7 @@ config.outbounds.forEach(group => {
     return;
   }
 
-  if (group.tag === "Relay") {
+  if (group.tag === "Relay" || group.tag === "🔗 Relay") {
     group.outbounds.push(...terminalTags);
   } else {
     group.outbounds.push(...allTags);
