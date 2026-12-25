@@ -36,7 +36,9 @@ openwrt端的**mac地址过滤、仅常用端口代理**脚本在1.14中已不�
 ```
 https://cdn.jsdelivr.net/gh/Mk8gg/sing-box_template_merge_sub-store@main/merge.js#name=<你在sub-store中的订阅名称>&type=<在sub-store中的订阅类型>&noCache
 ```
-如需引入自定义规则文件，可在链接末尾追加 `&rules=<规则文件名>`。
+如需引入自定义规则文件，可在链接末尾追加 `&rules=<规则文件名>`；另支持两个可选参数：
+- `&auto_exclude=<正则>`：按节点名称正则过滤不加入 `urltest` 自动测速组的节点（例如 `剩余|到期|官网`）
+- `&secret=<密钥>`：动态注入 `experimental.clash_api.secret`
 
 type 可以赋值 0 或 1,0 表示单条订阅，1 表示组合订阅
 
