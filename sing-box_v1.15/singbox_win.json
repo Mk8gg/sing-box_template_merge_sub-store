@@ -123,8 +123,8 @@
       "type": "urltest",
       "tag": "⚡ Auto",
       "outbounds": [],
-      "interval": "3m",
-      "tolerance": 30
+      "interval": "5m",
+      "tolerance": 120
     },
     {
       "type": "selector",
@@ -340,11 +340,13 @@
       },
       {
         "clash_mode": "direct",
-        "outbound": "🎯 Direct-Out"
+        "outbound": "🎯 Direct-Out",
+        "action": "route"
       },
       {
         "clash_mode": "global",
-        "outbound": "🚀 Default"
+        "outbound": "🚀 Default",
+        "action": "route"
       },
       {
         "ip_is_private": true,
